@@ -1,0 +1,219 @@
+@import "tailwindcss";
+:root{--forest:#173d2b;--leaf:#477b50;--cream:#f8f5ed;--sand:#e8d9c2;--ink:#202b23;--muted:#777d72;--gold:#c7a66a}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--cream);color:var(--ink);font-family:Arial,Helvetica,sans-serif}a{color:inherit;text-decoration:none}button,select,input{font:inherit}.announcement{height:30px;background:var(--forest);color:#f8f5ed;display:flex;align-items:center;justify-content:center;gap:12px;font-size:9px;letter-spacing:1.8px}.announcement span{color:#d7bd83}.site-header{height:86px;padding:0 6.5%;display:grid;grid-template-columns:1fr 1.5fr 1fr;align-items:center;background:rgba(248,245,237,.97);position:sticky;top:0;z-index:20;border-bottom:1px solid #e8e3d8}.wordmark{display:flex;align-items:center;gap:10px;color:var(--forest);font-family:Georgia,serif;font-size:22px;line-height:.9;white-space:nowrap}.wordmark i,.footer-brand i{font-size:13px;font-weight:400}.wordmark small{display:block;font:8px Arial,sans-serif;letter-spacing:2.5px;margin-top:7px;color:#8b8b79}.wordmark-icon{width:36px;height:36px;border:1px solid #a9b59e;border-radius:50%;display:grid;place-items:center}.desktop-nav{display:flex;justify-content:center;gap:42px}.desktop-nav a{font-size:12px;color:#596158;padding:12px 0;position:relative}.desktop-nav a.active,.desktop-nav a:hover{color:var(--forest)}.desktop-nav a.active:after{content:"";height:2px;background:var(--gold);position:absolute;bottom:3px;left:0;right:0}.header-actions{display:flex;justify-content:flex-end;align-items:center;gap:22px}.icon-button,.bag-button{border:0;background:none;color:var(--forest);cursor:pointer;display:flex;align-items:center;gap:8px}.icon-button svg,.bag-button svg{width:19px}.bag-button{font-size:11px;letter-spacing:.4px}.mobile-menu,.mobile-nav{display:none}.search-strip{padding:15px 7%;background:#eeeadf;display:flex;align-items:center;gap:12px}.search-strip input{border:0;background:transparent;outline:0;flex:1}.search-strip button{border:0;background:none;color:var(--forest);cursor:pointer}.hero{height:min(610px,67vw);min-height:450px;background-size:cover;background-position:center;display:flex;align-items:center;position:relative;color:white;padding:0 10%}.hero-content{max-width:550px}.eyebrow{font-size:9px;letter-spacing:2.4px;color:var(--leaf);font-weight:bold}.eyebrow.light{color:#e2d3ad}.hero h1{font:clamp(48px,6.6vw,88px)/.98 Georgia,serif;font-weight:400;letter-spacing:-3px;margin:23px 0}.hero p{font:16px/1.7 Georgia,serif;max-width:390px;color:#f2eee5}.light-link{display:inline-flex;align-items:center;gap:13px;margin-top:28px;font-size:9px;letter-spacing:1.7px;border-bottom:1px solid #d5c39d;padding-bottom:10px}.hero-stamp{position:absolute;right:7%;bottom:42px;border:1px solid #e5d7b0;border-radius:50%;width:105px;height:105px;display:grid;place-content:center;text-align:center;font-size:8px;letter-spacing:1.3px;line-height:1.8;color:#f4e8c8;transform:rotate(10deg)}.intro-row{padding:105px 12%;display:grid;grid-template-columns:1fr 1fr;align-items:end;gap:12%}.intro-row h2,.collection-head h2{font:clamp(42px,5vw,62px)/1.02 Georgia,serif;font-weight:400;letter-spacing:-1.8px;margin:18px 0 0}.intro-row h2 em,.closing-note em{color:var(--leaf);font-weight:400}.intro-row>p{font:17px/1.8 Georgia,serif;color:#73796f;max-width:440px;margin:0 0 7px}.collection{padding:40px 7% 110px;background:#f0ede4}.collection-head{display:flex;align-items:end;justify-content:space-between;margin-bottom:40px}.collection-head h2{font-size:46px;margin:12px 0}.collection-head>div>p{font-size:12px;color:var(--muted)}.green-dot{color:var(--leaf)}.sort-control{display:flex;gap:9px;align-items:center;border-bottom:1px solid #b9b9a9;padding:10px 0;font-size:11px;color:#697267}.sort-control select{border:0;background:transparent;outline:0;color:var(--forest);font-size:11px}.product-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:27px}.product-image{height:auto;aspect-ratio: .78;position:relative;overflow:hidden;background:#e4e1d7}.product-image img{object-fit:cover;transition:transform .7s}.product-card:hover .product-image img{transform:scale(1.045)}.product-index{position:absolute;top:13px;left:14px;color:white;font:12px Georgia,serif;text-shadow:0 1px 5px #333}.product-tag{position:absolute;top:13px;left:45px;background:#f8f5ed;padding:7px 9px;font-size:8px;letter-spacing:1px;color:var(--forest)}.save-button{position:absolute;right:12px;top:12px;border:0;border-radius:50%;width:34px;height:34px;background:#f8f5eddd;color:var(--forest);display:grid;place-items:center;cursor:pointer}.save-button.saved{color:#a34f55}.quick-add{position:absolute;bottom:0;left:0;right:0;height:43px;border:0;background:#173d2beF;color:white;display:flex;align-items:center;justify-content:center;gap:9px;font-size:9px;letter-spacing:1.4px;cursor:pointer;transform:translateY(100%);transition:transform .25s}.product-card:hover .quick-add,.quick-add:focus{transform:translateY(0)}.product-meta{display:flex;justify-content:space-between;gap:10px;padding-top:15px}.product-meta h3{font:18px Georgia,serif;font-weight:400;margin:0 0 7px}.product-meta p{font-size:10px;line-height:1.5;color:#83877d;margin:0;max-width:190px}.product-meta>b{font-size:11px;white-space:nowrap;color:var(--forest)}.closing-note{padding:45px 8%;display:flex;align-items:center;justify-content:center;gap:20px;color:var(--forest)}.closing-note>span{color:var(--gold);font-size:26px}.closing-note p{font:25px Georgia,serif}.closing-note a{margin-left:30px}.footer{background:var(--forest);color:#f8f5ed;padding:60px 8% 25px;display:grid;grid-template-columns:1fr 1fr;gap:35px}.footer-brand{font:30px Georgia,serif}.footer p{font:14px Georgia,serif;color:#c4d0c2}.footer-links{display:flex;justify-content:flex-end;gap:28px;align-items:center;font-size:11px}.footer-bottom{grid-column:1/-1;border-top:1px solid #ffffff2b;padding-top:20px;display:flex;justify-content:space-between;align-items:center;gap:16px}.footer-bottom small{color:#c0c9bd;font-size:9px;letter-spacing:.6px}.footer-credit{color:#d6c8a8;font-size:10px;letter-spacing:.4px;transition:color .2s ease}.footer-credit strong{color:#f8f5ed;font-weight:600}.footer-credit:hover{color:#ffffff}.footer-credit:hover strong{color:#d6bd83}.overlay{position:fixed;inset:0;background:#101a15a8;z-index:50;display:flex;justify-content:flex-end}.cart-drawer{height:100%;width:min(480px,100%);background:var(--cream);padding:30px;display:flex;flex-direction:column}.drawer-head{display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #ded9ce;padding-bottom:22px}.drawer-head h2{font:34px Georgia,serif;margin:8px 0 0}.drawer-head h2 span{font-size:18px;color:#899084}.empty-cart{margin:auto;text-align:center;max-width:270px;color:var(--forest)}.empty-cart h3{font:25px Georgia,serif;font-weight:400}.empty-cart p,.cart-bottom p{font-size:12px;color:#7c8378;line-height:1.6}.dark-button{background:var(--forest);color:white;border:0;padding:15px 22px;font-size:9px;letter-spacing:1.4px;cursor:pointer;margin-top:15px}.cart-lines{overflow:auto;flex:1}.cart-line{display:flex;gap:16px;padding:20px 0;border-bottom:1px solid #e2ddd2}.cart-line img{width:88px;height:105px;object-fit:cover}.line-info{display:flex;flex-direction:column;gap:9px;font-size:12px}.line-info b{font:17px Georgia,serif}.line-info>span{color:var(--forest)}.quantity{display:flex;align-items:center;gap:12px}.quantity button{border:1px solid #d8d4c9;background:transparent;width:25px;height:25px;display:grid;place-items:center;cursor:pointer}.quantity .remove{margin-left:8px;border:0}.cart-bottom{border-top:1px solid #ddd7cb;padding-top:18px}.subtotal{display:flex;justify-content:space-between;font-size:13px}.full{width:100%}.cart-bottom>small{display:block;text-align:center;font-size:9px;color:#858a7f;margin-top:12px}
+@media(max-width:900px){.site-header{padding:0 4%;grid-template-columns:1fr 1fr}.desktop-nav{gap:20px}.wordmark{font-size:19px}.product-grid{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:35px}.quick-add{transform:translateY(0)}.intro-row{padding:75px 8%;gap:7%}}
+@media(max-width:640px){.announcement{font-size:7px;letter-spacing:1px}.site-header{height:72px;grid-template-columns:38px 1fr 90px;padding:0 5%}.mobile-menu{display:flex}.desktop-nav{display:none}.wordmark{justify-self:center;font-size:18px}.wordmark-icon{width:30px;height:30px}.header-actions{gap:12px}.bag-button span{display:none}.mobile-nav{display:flex;flex-direction:column;background:var(--cream);position:sticky;top:72px;z-index:19;padding:8px 7% 18px;border-bottom:1px solid #e5dfd3}.mobile-nav a{padding:12px 0;border-bottom:1px solid #e9e4da;font:18px Georgia,serif}.hero{min-height:510px;height:75vh;background-position:58% center;padding:0 8%}.hero h1{font-size:58px;letter-spacing:-2px}.hero p{font-size:14px;max-width:300px}.hero-stamp{width:82px;height:82px;font-size:7px;right:7%;bottom:25px}.intro-row{grid-template-columns:1fr;padding:65px 8%;gap:25px}.intro-row h2{font-size:52px}.intro-row>p{font-size:15px}.collection{padding:55px 5% 70px}.collection-head{align-items:start;gap:15px;flex-direction:column}.collection-head h2{font-size:40px}.product-grid{gap:26px 13px}.product-meta{display:block}.product-meta h3{font-size:16px}.product-meta>b{display:block;margin-top:8px}.product-meta p{font-size:10px}.product-tag{font-size:7px;padding:6px}.closing-note{padding:30px 4%;gap:10px}.closing-note p{font-size:19px}.closing-note a{margin-left:5px}.footer{padding:45px 7% 22px;grid-template-columns:1fr}.footer-links{justify-content:flex-start;flex-wrap:wrap;gap:20px}.footer-bottom{grid-column:1;flex-direction:column;align-items:flex-start;gap:12px}.cart-drawer{padding:22px}.search-strip{padding:13px 5%}}
+
+/* BEAUTY SERVICES EXPERIENCE */
+.beauty-services-hero{min-height:590px}
+.beauty-services-intro{padding:100px 12%;display:grid;grid-template-columns:1fr 1fr;column-gap:12%;align-items:end}
+.beauty-services-intro>.eyebrow{grid-column:1/-1}
+.beauty-services-intro h2{font:clamp(42px,5vw,64px)/1.04 Georgia,serif;font-weight:400;letter-spacing:-1.8px;margin:20px 0 0}
+.beauty-services-intro h2 em,.beauty-detail-intro h2 em,.beauty-detail-benefit-copy h2 em,.beauty-detail-steps h2 em{color:var(--leaf);font-weight:400}
+.beauty-services-intro>p{font:17px/1.85 Georgia,serif;color:#73796f;margin:0 0 5px;max-width:500px}
+.beauty-services-list{padding:75px 7% 110px;background:#f0ede4}
+.beauty-services-heading{display:flex;justify-content:space-between;align-items:end;gap:25px;margin-bottom:38px}
+.beauty-services-heading h2{font:clamp(38px,4.5vw,54px)/1.05 Georgia,serif;font-weight:400;margin:12px 0 0}
+.beauty-services-heading h2>span{color:var(--leaf)}
+.beauty-services-heading>p{font:15px Georgia,serif;color:#777d72;margin:0 0 7px}
+.beauty-service-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:34px 25px}
+.beauty-service-card{display:block;min-width:0;color:var(--ink)}
+.beauty-service-image{position:relative;aspect-ratio:.88;overflow:hidden;background:#deded2}
+.beauty-service-image img{object-fit:cover;transition:transform .65s}
+.beauty-service-card:hover .beauty-service-image img{transform:scale(1.045)}
+.beauty-service-number{position:absolute;left:16px;top:16px;color:white;font:17px Georgia,serif;text-shadow:0 1px 6px #333}
+.beauty-service-arrow{position:absolute;right:15px;bottom:15px;width:42px;height:42px;border-radius:50%;background:var(--cream);color:var(--forest);display:grid;place-items:center;transition:background .2s,color .2s,transform .2s}
+.beauty-service-card:hover .beauty-service-arrow{background:var(--forest);color:white;transform:translate(2px,-2px)}
+.beauty-service-copy{padding:18px 1px 0;display:flex;justify-content:space-between;align-items:start;gap:12px}
+.beauty-service-copy h3{font:25px Georgia,serif;font-weight:400;margin:0 0 8px}
+.beauty-service-copy p{font-size:12px;line-height:1.7;color:#777d72;margin:0;max-width:290px}
+.beauty-service-link{display:flex;align-items:center;gap:5px;white-space:nowrap;font-size:8px;letter-spacing:1px;color:var(--forest);padding-top:7px}
+.beauty-services-closing,.beauty-detail-bottom{background:var(--forest);color:#f8f5ed;text-align:center;padding:85px 8%}
+.beauty-services-closing h2,.beauty-detail-bottom h2{font:clamp(42px,5vw,64px)/1.04 Georgia,serif;font-weight:400;margin:20px 0}
+.beauty-services-closing>p{font:16px/1.7 Georgia,serif;color:#c4d0c2;max-width:470px;margin:0 auto}
+.beauty-services-closing .light-link,.beauty-detail-bottom .light-link{margin-top:25px}
+.beauty-detail-hero{min-height:570px;background-size:cover;background-position:center;display:flex;align-items:center;padding:65px 10%;color:white}
+.beauty-detail-hero-content{max-width:650px}
+.beauty-detail-hero h1{font:clamp(58px,8vw,96px)/.98 Georgia,serif;font-weight:400;letter-spacing:-3px;margin:25px 0}
+.beauty-detail-hero-content>p{font:19px/1.7 Georgia,serif;max-width:490px;color:#f2eee5}
+.beauty-back-link{display:inline-flex;align-items:center;gap:9px;color:#f2eee5;font-size:9px;letter-spacing:1.5px;margin-bottom:55px}
+.beauty-detail-intro{padding:95px 12%;display:grid;grid-template-columns:1fr 1fr;gap:12%;align-items:end}
+.beauty-detail-intro h2,.beauty-detail-benefit-copy h2,.beauty-detail-steps h2{font:clamp(40px,4.5vw,58px)/1.05 Georgia,serif;font-weight:400;margin:18px 0 0}
+.beauty-detail-intro>p{font:17px/1.9 Georgia,serif;color:#73796f;margin:0 0 5px}
+.beauty-detail-benefits{padding:45px 9% 100px;display:grid;grid-template-columns:1fr 1fr;gap:9%;align-items:center;background:#f0ede4}
+.beauty-detail-image{position:relative;aspect-ratio:.95;overflow:hidden}
+.beauty-detail-image img{object-fit:cover}
+.beauty-detail-benefit-copy ul,.beauty-care-guidance ul{list-style:none;padding:0;margin:28px 0 0}
+.beauty-detail-benefit-copy li{display:flex;align-items:flex-start;gap:12px;padding:14px 0;border-bottom:1px solid #d9d9cd;font:14px/1.65 Georgia,serif;color:#596158}
+.beauty-detail-benefit-copy li svg{flex:none;color:var(--leaf);margin-top:2px}
+.beauty-treatment-options{padding:90px 10%}
+.beauty-treatment-list{border-top:1px solid #dcd8cc}
+.beauty-treatment-option{display:grid;grid-template-columns:55px 1fr;gap:15px;padding:25px 0;border-bottom:1px solid #dcd8cc}
+.beauty-treatment-option>span{font:17px Georgia,serif;color:var(--leaf)}
+.beauty-treatment-option h3{font:23px Georgia,serif;font-weight:400;margin:0 0 8px}
+.beauty-treatment-option p{font-size:13px;line-height:1.7;color:#777d72;margin:0;max-width:700px}
+.beauty-detail-steps{padding:85px 12%;display:grid;grid-template-columns:1fr 1fr;gap:12%;background:#f0ede4}
+.beauty-detail-steps ol{margin:0;padding-left:25px}
+.beauty-detail-steps li{padding:0 0 20px 10px;font:15px/1.7 Georgia,serif;color:#596158}
+.beauty-detail-steps li::marker{color:var(--leaf);font-family:Georgia,serif}
+.beauty-care-guidance{padding:90px 10%;display:grid;grid-template-columns:1fr 1fr;gap:10%}
+.beauty-care-guidance article+article{border-left:1px solid #ded9ce;padding-left:10%}
+.beauty-care-guidance h2{font:34px Georgia,serif;font-weight:400;margin:15px 0}
+.beauty-care-guidance li{font:13px/1.75 Georgia,serif;color:#73796f;padding:10px 0;border-bottom:1px solid #e6e1d7}
+@media(max-width:900px){
+ .beauty-service-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .beauty-service-copy{display:block}
+ .beauty-service-link{margin-top:10px}
+}
+@media(max-width:640px){
+ .beauty-services-hero{min-height:540px}
+ .beauty-services-intro{grid-template-columns:1fr;padding:70px 8%;gap:22px}
+ .beauty-services-intro>.eyebrow{grid-column:auto}
+ .beauty-services-intro h2{font-size:48px}
+ .beauty-services-intro>p{font-size:15px}
+ .beauty-services-list{padding:60px 6% 75px}
+ .beauty-services-heading{display:block}
+ .beauty-services-heading>p{margin-top:14px}
+ .beauty-service-grid{grid-template-columns:1fr;gap:32px}
+ .beauty-service-image{aspect-ratio:1.05}
+ .beauty-service-copy h3{font-size:24px}
+ .beauty-services-closing,.beauty-detail-bottom{padding:70px 7%}
+ .beauty-detail-hero{min-height:520px;padding:45px 8%;background-position:58% center}
+ .beauty-detail-hero h1{font-size:60px;letter-spacing:-2px}
+ .beauty-detail-hero-content>p{font-size:16px}
+ .beauty-back-link{margin-bottom:65px}
+ .beauty-detail-intro{grid-template-columns:1fr;padding:70px 8%;gap:22px}
+ .beauty-detail-intro h2,.beauty-detail-benefit-copy h2,.beauty-detail-steps h2{font-size:46px}
+ .beauty-detail-intro>p{font-size:15px}
+ .beauty-detail-benefits{grid-template-columns:1fr;padding:45px 7% 70px;gap:35px}
+ .beauty-detail-image{aspect-ratio:1.05}
+ .beauty-treatment-options{padding:65px 7%}
+ .beauty-detail-steps{grid-template-columns:1fr;padding:65px 8%;gap:28px}
+ .beauty-care-guidance{grid-template-columns:1fr;padding:65px 8%;gap:40px}
+ .beauty-care-guidance article+article{border-left:0;border-top:1px solid #ded9ce;padding:35px 0 0}
+}
+
+/* BEAUTY SERVICE HISTORY */
+.beauty-service-history{padding:90px 10%;background:#fbfaf6}
+.beauty-history-heading{margin-bottom:42px}
+.beauty-history-heading h2,.beauty-contact-information h2,.beauty-contact-form-heading h2{font:clamp(40px,4.5vw,58px)/1.05 Georgia,serif;font-weight:400;margin:18px 0}
+.beauty-history-heading h2 em,.beauty-contact-information h2 em,.beauty-contact-form-heading h2 em{color:var(--leaf);font-weight:400}
+.beauty-history-content{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
+.beauty-history-content article{padding:30px;background:#f0ede4}
+.beauty-history-icon{width:42px;height:42px;display:flex;align-items:center;justify-content:center;background:#e1e8dc;color:var(--forest);border-radius:50%;margin-bottom:25px}
+.beauty-history-content article>.eyebrow{display:block}
+.beauty-history-content h3{font:25px Georgia,serif;font-weight:400;margin:12px 0}
+.beauty-history-content article p{font:14px/1.85 Georgia,serif;color:#687166;margin:0}
+.beauty-history-content .beauty-history-purpose{grid-column:1/-1;background:var(--forest);color:#f8f5ed}
+.beauty-history-purpose p{color:#d5ded3!important}
+.beauty-history-note{font:12px/1.8 Georgia,serif;color:#85887e;margin:25px 0 0}
+.beauty-contact-button{display:inline-flex;align-items:center;justify-content:center;gap:12px;padding:16px 25px;background:#d7b77b;color:#172b20;font-size:10px;font-weight:600;letter-spacing:1.4px;text-decoration:none;transition:background .2s,transform .2s}
+.beauty-contact-button:hover{background:#e8c995;transform:translateY(-2px)}
+.beauty-contact-button-hero{margin-top:24px;background:#f2e6cf}
+.beauty-detail-contact-copy{max-width:470px;margin:0 auto;color:#d5ded3;font:15px/1.8 Georgia,serif}
+.beauty-detail-bottom .beauty-contact-button{margin-top:28px}
+.beauty-detail-bottom .light-link{display:flex;width:max-content;margin:25px auto 0}
+.beauty-contact-page{background:#fbfaf6}
+.beauty-contact-hero{background:linear-gradient(110deg,rgba(13,37,26,.94),rgba(13,37,26,.72)),#163b29;color:#f8f5ed;padding:65px 12% 95px;min-height:410px}
+.beauty-contact-back{display:flex;align-items:center;gap:8px;color:#e7e3d8;text-decoration:none;font-size:10px;letter-spacing:1px;margin-bottom:65px}
+.beauty-contact-hero h1{font:clamp(58px,7vw,84px)/.98 Georgia,serif;font-weight:400;letter-spacing:-2px;margin:24px 0}
+.beauty-contact-hero h1 em{color:#d7b77b;font-weight:400}
+.beauty-contact-hero>p{font:17px/1.8 Georgia,serif;color:#e0e5dc;max-width:520px}
+.beauty-contact-main{padding:85px 10%;display:grid;grid-template-columns:.85fr 1.15fr;gap:10%;align-items:start}
+.beauty-contact-information>p{font:15px/1.9 Georgia,serif;color:#73796f;margin:22px 0 35px}
+.beauty-contact-method{display:flex;align-items:center;gap:15px;padding:19px 0;border-top:1px solid #ded9ce;color:var(--ink);text-decoration:none}
+.beauty-contact-method>span{width:43px;height:43px;border-radius:50%;display:flex;align-items:center;justify-content:center;background:#e5eadf;color:var(--forest)}
+.beauty-contact-method>div{display:grid;gap:6px;flex:1}
+.beauty-contact-method small{font-size:9px;letter-spacing:1.4px;color:#85887e}
+.beauty-contact-method strong{font:18px Georgia,serif;font-weight:400}
+.beauty-contact-selected{font-size:12px!important;color:var(--leaf)!important}
+.beauty-contact-form{background:#f0ede4;padding:38px;display:flex;flex-direction:column;gap:12px}
+.beauty-contact-form-heading{margin-bottom:15px}
+.beauty-contact-form-heading>p{font:14px/1.8 Georgia,serif;color:#73796f}
+.beauty-contact-form label{font-size:11px;letter-spacing:.5px;color:#4d594e;margin-top:8px}
+.beauty-contact-form input,.beauty-contact-form select,.beauty-contact-form textarea{width:100%;padding:14px 15px;border:1px solid #d8d5c9;background:#fbfaf6;color:#26372b;border-radius:0;font:14px Georgia,serif;outline:none}
+.beauty-contact-form input:focus,.beauty-contact-form select:focus,.beauty-contact-form textarea:focus{border-color:var(--leaf)}
+.beauty-contact-form textarea{resize:vertical}
+.beauty-contact-submit{display:flex;align-items:center;justify-content:center;gap:12px;padding:17px 20px;background:var(--forest);color:white;border:0;font-size:10px;letter-spacing:1.1px;cursor:pointer;margin-top:12px}
+.beauty-contact-submit:hover{background:var(--leaf)}
+.beauty-contact-form-note{font:11px/1.7 Georgia,serif;color:#7a8076;margin:3px 0 0}
+@media(max-width:800px){
+ .beauty-contact-main{grid-template-columns:1fr;gap:45px;padding:65px 8%}
+ .beauty-history-content{grid-template-columns:1fr}
+ .beauty-history-content .beauty-history-purpose{grid-column:auto}
+ .beauty-service-history{padding:70px 8%}
+ .beauty-contact-hero{padding:45px 8% 70px}
+ .beauty-contact-back{margin-bottom:55px}
+}
+@media(max-width:640px){
+ .beauty-contact-hero{min-height:390px}
+ .beauty-contact-hero h1{font-size:60px}
+ .beauty-contact-form{padding:25px 20px}
+ .beauty-contact-button{padding:15px 19px}
+}
+/* CATEGORY CONTACT EXPERIENCES */
+.beauty-landing-contact-button{margin-top:25px}
+.category-contact-button{margin-left:8px;white-space:nowrap}
+.category-contact-page .beauty-contact-hero h1 em{color:#d7b77b;font-weight:400}
+.category-contact-page .beauty-contact-form-heading h2{font:clamp(40px,4.5vw,58px)/1.05 Georgia,serif;font-weight:400;margin:18px 0}
+.category-contact-page .beauty-contact-form-heading h2 em{color:var(--leaf);font-weight:400}
+.category-contact-page .beauty-contact-form-heading>p{font:14px/1.8 Georgia,serif;color:#73796f}
+@media(max-width:800px){
+ .category-contact-button{margin:15px 0 0}
+}
+@media(max-width:640px){
+ .beauty-landing-contact-button{margin-top:20px}
+ .category-contact-button{margin-left:0}
+}
+/* CONTACT HERO PHOTOGRAPHY */
+.beauty-contact-hero{
+ background-repeat:no-repeat;
+ background-size:cover;
+ background-position:center;
+}
+.category-contact-page .beauty-contact-hero{
+ background-repeat:no-repeat;
+ background-size:cover;
+}
+@media(max-width:640px){
+ .beauty-contact-hero{
+  background-position:center!important;
+ }
+ .category-contact-page .beauty-contact-hero{
+  min-height:420px;
+ }
+}
+/* CATEGORY CONTACT IMAGE LAYERS */
+.category-contact-hero-image-stage{
+ position:relative;
+ isolation:isolate;
+ overflow:hidden;
+ background:#163b29;
+}
+.category-contact-hero-image-stage .category-contact-hero-image{
+ object-fit:cover;
+ object-position:center;
+ z-index:0;
+}
+.category-contact-hero-image-stage::before{
+ content:"";
+ position:absolute;
+ inset:0;
+ z-index:1;
+ background:linear-gradient(90deg,rgba(13,37,26,.93),rgba(13,37,26,.72) 48%,rgba(13,37,26,.20));
+ pointer-events:none;
+}
+.category-contact-hero-image-stage>*:not(.category-contact-hero-image){
+ position:relative;
+ z-index:2;
+}
+.category-contact-hero-home .category-contact-hero-image{object-position:center 55%}
+.category-contact-hero-fashion .category-contact-hero-image{object-position:center 42%}
+@media(max-width:640px){
+ .category-contact-hero-home .category-contact-hero-image{object-position:58% center}
+ .category-contact-hero-fashion .category-contact-hero-image{object-position:55% center}
+}
+.hero-actions{display:flex;align-items:center;gap:24px;flex-wrap:wrap;margin-top:28px}
+.hero-actions .light-link{margin-top:0}
+.hero-actions .beauty-contact-button{margin-top:0}
+@media(max-width:640px){.hero-actions{gap:16px}.hero-actions .beauty-contact-button{padding:13px 17px}}
