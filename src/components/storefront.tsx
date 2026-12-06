@@ -10,7 +10,7 @@ type CartContextType = { cart: CartLine[]; add: (p:Product)=>void; change:(id:st
 const CartContext = createContext<CartContextType | null>(null);
 export function useCart(){ const value=useContext(CartContext); if(!value) throw new Error("Cart provider missing"); return value; }
 
-const nav=[{href:"/beauty",label:"Beauty"},{href:"/home-decor",label:"Home Decor"},{href:"/fashion",label:"Fashion"}];
+const nav=[{href:"/beauty",label:"Beauty"},{href:"/home-decor",label:"Home Decor"},{href:"/fashion",label:"Fashion"},{href:"/about",label:"About Isabel"}];
 
 export function Storefront({children}:{children:React.ReactNode}){
  const [cart,setCart]=useState<CartLine[]>([]),[cartOpen,setCartOpen]=useState(false),[mobileOpen,setMobileOpen]=useState(false),[searchOpen,setSearchOpen]=useState(false),[query,setQuery]=useState("");

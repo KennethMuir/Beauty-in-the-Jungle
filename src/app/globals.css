@@ -217,3 +217,70 @@
 .hero-actions .light-link{margin-top:0}
 .hero-actions .beauty-contact-button{margin-top:0}
 @media(max-width:640px){.hero-actions{gap:16px}.hero-actions .beauty-contact-button{padding:13px 17px}}
+
+/* ISABEL NJOKI — ABOUT PAGE */
+.isabel-page{background:#f8f5ed;color:#173d2b}
+.isabel-hero{display:grid;grid-template-columns:minmax(0,1.08fr) minmax(0,.92fr);align-items:stretch;background:#f0ede4}
+.isabel-hero-copy{padding:75px clamp(35px,6vw,90px) 75px clamp(35px,8vw,120px);display:flex;flex-direction:column;justify-content:center;align-items:flex-start}
+.isabel-eyebrow{font-size:9px;letter-spacing:2.4px;font-weight:700;color:#8b956f}
+.isabel-hero h1,.isabel-section-heading h2,.isabel-fashion h2,.isabel-home h2,.isabel-closing h2{font:clamp(46px,5vw,72px)/1.02 Georgia,serif;font-weight:400;letter-spacing:-2px;margin:22px 0}
+.isabel-hero h1 em,.isabel-story h2 em,.isabel-story-heading em,.isabel-section-heading h2 em,.isabel-fashion h2 em,.isabel-home h2 em,.isabel-closing h2 em{color:#8b956f;font-weight:400}
+.isabel-signature{font:italic 17px Georgia,serif;color:#a18a5e;margin:0 0 28px}
+.isabel-story-heading{font:clamp(32px,3.2vw,46px)/1.12 Georgia,serif;font-weight:400;letter-spacing:-1px;margin:12px 0 24px}
+.isabel-hero-copy>p:not(.isabel-signature){font:15px/1.85 Georgia,serif;color:#626d60;margin:0 0 17px;max-width:620px}
+.isabel-link,.isabel-text-link,.isabel-cta{display:inline-flex;align-items:center;gap:12px;font-size:9px;letter-spacing:1.5px;border-bottom:1px solid #b7a77d;padding:12px 0;margin-top:22px}
+.isabel-portrait{position:relative;min-height:780px;overflow:hidden;background:#d8d6c9}
+.isabel-portrait img{object-fit:cover;object-position:center 35%}
+.isabel-photo-note{position:absolute;bottom:22px;right:24px;background:#173d2b;color:#f8f5ed;padding:12px 16px;font-size:8px;letter-spacing:1.8px}
+.isabel-section-label{font-size:9px;letter-spacing:1.8px;color:#8b956f;font-weight:700}
+.isabel-section-label span{color:#b39a65;margin-right:12px}
+.isabel-story h2{font:clamp(38px,4.5vw,57px)/1.08 Georgia,serif;font-weight:400;letter-spacing:-1.5px;margin:0 0 28px}
+.isabel-story-copy p,.isabel-fashion-copy p,.isabel-home-copy p,.isabel-closing>p{font:16px/1.9 Georgia,serif;color:#697267;margin:0 0 18px}
+.isabel-beauty{padding:95px 10%;background:#173d2b;color:#f8f5ed}
+.isabel-beauty .isabel-section-label{color:#d7bd83}
+.isabel-section-heading{max-width:650px;margin:55px auto 55px;text-align:center}
+.isabel-section-heading .isabel-eyebrow{color:#d7bd83}
+.isabel-section-heading h2{font-size:clamp(48px,5vw,68px);margin:18px 0}
+.isabel-section-heading h2 em{color:#d7bd83}
+.isabel-section-heading>p{font:16px/1.8 Georgia,serif;color:#d1d8ce}
+.isabel-service-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:0 35px}
+.isabel-service{border-top:1px solid #ffffff3b;padding:25px 0 30px}
+.isabel-service>span{font-size:10px;color:#d7bd83;letter-spacing:1px}
+.isabel-service h3{font:25px Georgia,serif;font-weight:400;margin:16px 0 10px}
+.isabel-service p{font:13px/1.8 Arial,sans-serif;color:#d1d8ce;max-width:310px}
+.isabel-beauty-note{font:15px/1.8 Georgia,serif;color:#e1e5dc;max-width:700px;margin:38px auto 10px;text-align:center}
+.isabel-beauty .isabel-text-link{display:flex;width:max-content;margin:25px auto 0;color:#f8f5ed}
+.isabel-fashion,.isabel-home{display:grid;grid-template-columns:1fr 1fr;min-height:620px}
+.isabel-fashion-image,.isabel-home-image{background-size:cover;background-position:center;min-height:520px}
+.isabel-fashion-image{background-image:url("/images/personal-style-edit.jpg")}
+.isabel-home-image{background-image:url("https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?auto=format&fit=crop&w=1400&q=85")}
+.isabel-fashion-copy,.isabel-home-copy{padding:85px 13%;display:flex;flex-direction:column;justify-content:center;align-items:flex-start}
+.isabel-fashion-copy .isabel-section-label,.isabel-home-copy .isabel-section-label{margin-bottom:55px}
+.isabel-fashion h2,.isabel-home h2{font-size:clamp(43px,4.8vw,62px);margin:18px 0 25px}
+.isabel-closing{padding:105px 15%;text-align:center;background:#f0ede4;display:flex;flex-direction:column;align-items:center}
+.isabel-closing>svg{color:#b39a65;margin-bottom:24px}
+.isabel-closing h2{font-size:clamp(44px,5vw,66px);margin:20px 0}
+.isabel-closing>p{max-width:700px}
+.isabel-closing h3{font:32px Georgia,serif;font-weight:400;margin:28px 0 0}
+.isabel-closing .isabel-blessing{color:#a18a5e;margin:8px 0 25px}
+.isabel-final-signature{font:italic 16px/1.8 Georgia,serif!important}
+.isabel-final-signature strong{font-style:normal;color:#173d2b}
+.isabel-cta{background:#173d2b;color:#f8f5ed;padding:17px 25px;margin-top:25px;border:0}
+@media(max-width:700px){
+ .isabel-hero,.isabel-fashion,.isabel-home{grid-template-columns:1fr}
+ .isabel-hero-copy{padding:65px 8% 55px}
+ .isabel-hero h1{font-size:58px}
+ .isabel-portrait{min-height:520px}
+ .isabel-story{padding:75px 8%;grid-template-columns:1fr;gap:35px}
+ .isabel-story h2{font-size:43px}
+ .isabel-beauty{padding:75px 8%}
+ .isabel-section-heading{margin:40px auto}
+ .isabel-service-grid{grid-template-columns:1fr 1fr;gap:0 20px}
+ .isabel-service h3{font-size:21px}
+ .isabel-fashion-image,.isabel-home-image{min-height:360px}
+ .isabel-fashion-copy,.isabel-home-copy{padding:65px 8%}
+ .isabel-fashion-copy .isabel-section-label,.isabel-home-copy .isabel-section-label{margin-bottom:35px}
+ .isabel-home-image{order:-1}
+ .isabel-closing{padding:75px 8%}
+}
+@media(max-width:420px){.isabel-service-grid{grid-template-columns:1fr}.isabel-hero h1{font-size:52px}}
