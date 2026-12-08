@@ -25,7 +25,7 @@ const contactDetails = {
       "Home styling advice",
       "Other home decor enquiry"
     ],
-    messageHeading: <>Let's create<br /><em>your space.</em></>,
+    messageHeading: <>Let&apos;s create<br /><em>your space.</em></>,
     back: "/home-decor"
   },
   fashion: {
@@ -45,7 +45,7 @@ const contactDetails = {
       "Product availability",
       "Other fashion enquiry"
     ],
-    messageHeading: <>Let's find<br /><em>your style.</em></>,
+    messageHeading: <>Let&apos;s find<br /><em>your style.</em></>,
     back: "/fashion"
   }
 };
@@ -99,7 +99,7 @@ export function CategoryContactPage({ kind }: { kind: ContactKind }) {
 
       <section className="beauty-contact-main">
         <div className="beauty-contact-information">
-          <span className="eyebrow">LET'S CONNECT</span>
+          <span className="eyebrow">LET&apos;S CONNECT</span>
           <h2>{details.messageHeading}</h2>
           <p>{details.information}</p>
 

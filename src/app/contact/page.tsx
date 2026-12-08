@@ -1,7 +1,28 @@
+import type { Metadata } from "next";
 import Link from "next/link";
 import { ArrowLeft, ArrowUpRight, MessageCircle, Phone } from "lucide-react";
 import { ContactEnquiryForm } from "@/components/contact-enquiry-form";
 import { beautyServices } from "@/data/beauty-services";
+export const metadata: Metadata = {
+  title: "Contact & Enquiries",
+  description:
+    "Contact Beauty in the Jungle to enquire about beauty treatments, fashion, home décor or arranging your next visit in Naivasha, Kenya.",
+  alternates: {
+    canonical: "/contact",
+  },
+  openGraph: {
+    title: "Contact Beauty in the Jungle",
+    description:
+      "Get in touch with our team about treatments and lifestyle enquiries.",
+    url: "/contact",
+    images: [
+      {
+        url: "/images/contact-beauty.jpg",
+        alt: "Contact Beauty in the Jungle",
+      },
+    ],
+  },
+};
 
 export default async function ContactPage({
   searchParams
@@ -24,13 +45,13 @@ export default async function ContactPage({
       >
         <Link href="/beauty" className="beauty-contact-back"><ArrowLeft size={15} /> BACK TO BEAUTY</Link>
         <span className="eyebrow light">BEAUTY IN THE JUNGLE</span>
-        <h1>We'd love to<br /><em>hear from you.</em></h1>
+        <h1>We&apos;d love to<br /><em>hear from you.</em></h1>
         <p>Have a question about a treatment or ready to plan your next moment of care? Get in touch with our team.</p>
       </section>
 
       <section className="beauty-contact-main">
         <div className="beauty-contact-information">
-          <span className="eyebrow">LET'S CONNECT</span>
+          <span className="eyebrow">LET&apos;S CONNECT</span>
           <h2>Your moment<br /><em>starts here.</em></h2>
           <p>Contact us to enquire about our treatments, discuss your preferences or ask for more information before your visit.</p>
 

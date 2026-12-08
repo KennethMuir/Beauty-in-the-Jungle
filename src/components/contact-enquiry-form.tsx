@@ -33,7 +33,7 @@ export function ContactEnquiryForm({ selectedService }: ContactEnquiryFormProps)
     <form className="beauty-contact-form" onSubmit={handleSubmit}>
       <div className="beauty-contact-form-heading">
         <span className="eyebrow">SEND AN ENQUIRY</span>
-        <h2>Let's talk about<br /><em>your next visit.</em></h2>
+        <h2>Let&apos;s talk about<br /><em>your next visit.</em></h2>
         <p>Complete the details below and continue to WhatsApp to send your enquiry directly to our team.</p>
       </div>
       <label htmlFor="enquiry-name">Your name</label>

@@ -51,7 +51,7 @@ export function AboutIsabelPage() {
     </p>
 
     <Link href="/contact" className="isabel-link">
-      LET'S CREATE SOMETHING BEAUTIFUL <ArrowUpRight size={16} />
+      LET&apos;S CREATE SOMETHING BEAUTIFUL <ArrowUpRight size={16} />
     </Link>
   </div>
 
@@ -93,7 +93,7 @@ export function AboutIsabelPage() {
           <div className="isabel-section-label"><span>03</span> PERSONAL STYLE</div>
           <span className="isabel-eyebrow">THE STYLE EDIT</span>
           <h2>Style comes <em>naturally</em> to me.</h2>
-          <p>I am a stylist by default! I love working with both men and women, exploring individual tastes and bringing out the best in every person's look.</p>
+          <p>I am a stylist by default! I love working with both men and women, exploring individual tastes and bringing out the best in every person&apos;s look.</p>
           <p>Whether it is putting together an outfit, choosing the right accessories, refining a personal style or rescuing a fashion mishap, I enjoy turning everyday looks into something special.</p>
           <p>I believe style is not about following every trend. It is about discovering what works for you, expressing your personality and wearing it with confidence. Give me a fashion disaster and I will gladly work towards a runway sensation!</p>
           <Link href="/fashion" className="isabel-text-link">EXPLORE THE STYLE EDIT <ArrowUpRight size={15} /></Link>
@@ -116,7 +116,7 @@ export function AboutIsabelPage() {
         <Sparkles size={25} strokeWidth={1.2} />
         <span className="isabel-eyebrow">A LITTLE BEAUTY GOES A LONG WAY</span>
         <h2>My joy is in the <em>transformation.</em></h2>
-        <p>Whether I am caring for someone's skin, styling an outfit, grooming, or giving a room a new lease of life, the joy is in seeing the transformation. I love the work of my hands, I love learning, and I believe there is always room to grow and create something more beautiful.</p>
+        <p>Whether I am caring for someone&apos;s skin, styling an outfit, grooming, or giving a room a new lease of life, the joy is in seeing the transformation. I love the work of my hands, I love learning, and I believe there is always room to grow and create something more beautiful.</p>
         <p>To me, every person deserves to feel welcome, every style deserves a chance to shine, and every space has the potential to become something wonderful.</p>
         <h3>All are welcome.</h3>
         <p className="isabel-blessing">May God bless you all. 🙏</p>

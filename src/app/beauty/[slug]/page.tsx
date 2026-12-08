@@ -1,9 +1,48 @@
+import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { ArrowLeft, ArrowUpRight, Check, BookOpen, Sparkles } from "lucide-react";
 import { beautyServices, getBeautyService } from "@/data/beauty-services";
 
+
+export async function generateMetadata({
+  params,
+}: {
+  params: Promise<{ slug: string }>;
+}): Promise<Metadata> {
+  const { slug } = await params;
+  const service = getBeautyService(slug);
+
+  if (!service) {
+    return {
+      title: "Beauty Treatment Not Found",
+      robots: {
+        index: false,
+        follow: false,
+      },
+    };
+  }
+
+  return {
+    title: `${service.name} in Naivasha`,
+    description: service.shortDescription,
+    alternates: {
+      canonical: `/beauty/${service.slug}`,
+    },
+    openGraph: {
+      title: `${service.name} | Beauty in the Jungle`,
+      description: service.shortDescription,
+      url: `/beauty/${service.slug}`,
+      images: [
+        {
+          url: service.image,
+          alt: `${service.name} at Beauty in the Jungle`,
+        },
+      ],
+    },
+  };
+}
 export function generateStaticParams() {
   return beautyServices.map((service) => ({ slug: service.slug }));
 }
